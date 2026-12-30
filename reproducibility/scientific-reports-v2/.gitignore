@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.csv
+*.csv.gz
+*.xlsx
+*.xls
+*.parquet
+*.pkl
+*.pickle
+*.zip
+*.npz
+*.json
+inputs/
+data/
+results/
+checkpoints/
